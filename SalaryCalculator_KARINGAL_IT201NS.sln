@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SalaryCalculator_KARINGAL_IT201NS", "SalaryCalculator_KARINGAL_IT201NS\SalaryCalculator_KARINGAL_IT201NS.csproj", "{A0BAC320-5C1D-4E60-ADD4-1BF8782D404D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A0BAC320-5C1D-4E60-ADD4-1BF8782D404D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A0BAC320-5C1D-4E60-ADD4-1BF8782D404D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A0BAC320-5C1D-4E60-ADD4-1BF8782D404D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A0BAC320-5C1D-4E60-ADD4-1BF8782D404D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {810B4DED-C158-4447-B693-5F2FB0260C15}
+	EndGlobalSection
+EndGlobal
